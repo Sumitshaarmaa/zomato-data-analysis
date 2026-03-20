@@ -62,7 +62,7 @@ Customer satisfaction depends more on service quality, cuisine variety, and acce
 ---
 
 ## 📥 Dataset Source
-https://www.kaggle.com/datasets/
+https://www.kaggle.com/datasets/pranavuikey/zomato-eda/data
 
 ---
 
